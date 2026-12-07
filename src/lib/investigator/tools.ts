@@ -1,5 +1,5 @@
-import type { Analysis, BatchResult } from '../analyze';
-import { mean, median, sd, twoSample, pearson, spearman, correlationP } from '../stats';
+import type { Analysis, BatchResult } from '../analyze.js';
+import { mean, median, sd, twoSample, pearson, spearman, correlationP } from '../stats.js';
 
 /**
  * The investigator's tools. Pure functions over the analysed batches: same input, same numbers.

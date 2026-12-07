@@ -1,8 +1,8 @@
-import { analyze } from '../analyze';
-import { generateCasePlant, type CasePlant, type PlantedCause } from '../rootCauses';
-import { openCases, type Case } from './cases';
-import { toDataset, type Dataset } from './tools';
-import type { Report, RootCause } from './agent';
+import { analyze } from '../analyze.js';
+import { generateCasePlant, type CasePlant, type PlantedCause } from '../rootCauses.js';
+import { openCases, type Case } from './cases.js';
+import { toDataset, type Dataset } from './tools.js';
+import type { Report, RootCause } from './agent.js';
 
 /** A plant ready for investigation: analysed batches, open cases, the tool dataset. */
 export interface Scenario { plant: CasePlant; ds: Dataset; cases: Case[] }

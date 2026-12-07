@@ -1,6 +1,6 @@
-import { DEMO_SEED } from './lib/synthetic';
-import { runRulesInvestigation, MAX_TURNS, PLANNER_MODEL, CHEAP_MODEL, type TraceEvent, type Report, type Verdict } from './lib/investigator/agent';
-import { scenario, caseFor, scoreReport, type Scenario } from './lib/investigator/scoring';
+import { DEMO_SEED } from './lib/synthetic.js';
+import { runRulesInvestigation, MAX_TURNS, PLANNER_MODEL, CHEAP_MODEL, type TraceEvent, type Report, type Verdict } from './lib/investigator/agent.js';
+import { scenario, caseFor, scoreReport, type Scenario } from './lib/investigator/scoring.js';
 import evalJson from '../docs/investigator-eval.json';
 
 /** Section 08: the root-cause investigator with its live trace panel. Self-contained state; main.ts only mounts it. */

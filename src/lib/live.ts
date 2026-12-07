@@ -1,5 +1,5 @@
-import type { Batch } from './types';
-import { DEFAULT_SETTINGS, massBalance, type Settings, type Score } from './analyze';
+import type { Batch } from './types.js';
+import { DEFAULT_SETTINGS, massBalance, type Settings, type Score } from './analyze.js';
 
 /**
  * LIVE MODE: the same signals as analyze(), but with no look-ahead.

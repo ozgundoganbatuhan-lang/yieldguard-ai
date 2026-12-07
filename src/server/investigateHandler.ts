@@ -1,8 +1,8 @@
 import { join } from 'node:path';
-import { runClaudeInvestigation, runRulesInvestigation, type TraceEvent } from '../lib/investigator/agent';
-import { scenario } from '../lib/investigator/scoring';
-import { anthropicClient, cachedClient } from './investigatorLlm';
-import { reserveDailyAiCall } from './aiBudget';
+import { runClaudeInvestigation, runRulesInvestigation, type TraceEvent } from '../lib/investigator/agent.js';
+import { scenario } from '../lib/investigator/scoring.js';
+import { anthropicClient, cachedClient } from './investigatorLlm.js';
+import { reserveDailyAiCall } from './aiBudget.js';
 
 /**
  * POST /api/investigate {seed, caseId} → NDJSON stream of trace events (local dev server only).

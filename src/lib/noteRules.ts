@@ -1,4 +1,4 @@
-import type { WasteCategory } from './types';
+import type { WasteCategory } from './types.js';
 
 /**
  * Rule layer of the note classifier: a food-safety-aware lexicon (English plus the Turkish

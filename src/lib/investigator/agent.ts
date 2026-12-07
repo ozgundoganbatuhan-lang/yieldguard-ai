@@ -1,8 +1,8 @@
-import type { Case } from './cases';
+import type { Case } from './cases.js';
 import {
   TOOL_DEFS, queryBatches, correlate, compareGroups, counterfactual, readOperatorNotes, describeFilter,
   type Dataset, type Filter, type CompareResult, type CorrelateResult, type CounterfactualResult, type CorrelateVariable,
-} from './tools';
+} from './tools.js';
 
 /**
  * The autonomous root-cause investigator. Browser-safe: no Node imports, the model client is injected.

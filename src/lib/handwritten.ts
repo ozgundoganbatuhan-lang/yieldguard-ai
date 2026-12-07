@@ -1,4 +1,4 @@
-import type { WasteCategory } from './types';
+import type { WasteCategory } from './types.js';
 
 /**
  * 64 hand-written waste notes (8 per stream) that do NOT come from the phrase pools in

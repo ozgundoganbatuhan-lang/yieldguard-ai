@@ -6,6 +6,8 @@ YieldGuard runs a **mass balance on every production batch** (input = product + 
 **unaccounted loss**), raises an alarm on the missing kilograms during the shift, and routes each recorded waste stream up the
 food recovery hierarchy. It runs in the browser on a CSV, with no key and no upload.
 
+**Live demo:** https://yieldguard-ai-roan.vercel.app · the public deployment runs keyless: the brief, note routing and investigator use the deterministic engines (no AI key, no model calls, $0). The Claude path (Opus 5.5 investigator, Haiku note reader) is available locally with your own key (`ANTHROPIC_API_KEY=… npm start`).
+
 ## Why this matters
 
 Waste reports only contain what someone wrote down. Food that enters a line but leaves as neither product nor logged waste,

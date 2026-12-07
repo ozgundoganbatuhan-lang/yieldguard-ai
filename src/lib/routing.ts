@@ -1,4 +1,4 @@
-import type { WasteCategory } from './types';
+import type { WasteCategory } from './types.js';
 
 /**
  * Food Recovery Hierarchy (US EPA): prevent > feed people > feed animals >

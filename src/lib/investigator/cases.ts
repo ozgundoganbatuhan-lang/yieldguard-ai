@@ -1,4 +1,4 @@
-import type { Analysis } from '../analyze';
+import type { Analysis } from '../analyze.js';
 
 /** A loss pattern the detector flagged and a person (or the investigator agent) should explain. */
 export interface Case {

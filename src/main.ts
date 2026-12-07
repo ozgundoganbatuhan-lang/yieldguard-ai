@@ -1,17 +1,17 @@
 import './style.css';
-import type { Batch } from './lib/types';
-import { generateDemoBatches } from './lib/synthetic';
-import { analyze, DEFAULT_SETTINGS, type Analysis, type BatchResult, type Settings } from './lib/analyze';
-import { defaultModel } from './lib/classifier';
-import { CATEGORY_INFO, DESTINATIONS, type Destination } from './lib/routing';
-import { parseBatchesCsv, toCsv, CSV_HEADER, FIELDS, REQUIRED, type Field, type Mapping, type ParseResult } from './lib/csv';
-import { briefSourceLabel, deterministicBrief, toBriefInput, type BriefResult } from './lib/brief';
-import { SEED_SWEEP, NOTE_LLM_EVAL, LIVE_SWEEP } from './lib/evalResults';
-import { runLive, scoreLive, DEFAULT_LIVE } from './lib/live';
-import { investigatorSection, bindInvestigator } from './investigatorUi';
-import { duelSection, bindDuel } from './duelUi';
-import { liveSection, bindLive } from './liveUi';
-import { MAX_NOTES_PER_CALL, MAX_NOTE_CHARS, type LlmLabel } from './lib/noteLlm';
+import type { Batch } from './lib/types.js';
+import { generateDemoBatches } from './lib/synthetic.js';
+import { analyze, DEFAULT_SETTINGS, type Analysis, type BatchResult, type Settings } from './lib/analyze.js';
+import { defaultModel } from './lib/classifier.js';
+import { CATEGORY_INFO, DESTINATIONS, type Destination } from './lib/routing.js';
+import { parseBatchesCsv, toCsv, CSV_HEADER, FIELDS, REQUIRED, type Field, type Mapping, type ParseResult } from './lib/csv.js';
+import { briefSourceLabel, deterministicBrief, toBriefInput, type BriefResult } from './lib/brief.js';
+import { SEED_SWEEP, NOTE_LLM_EVAL, LIVE_SWEEP } from './lib/evalResults.js';
+import { runLive, scoreLive, DEFAULT_LIVE } from './lib/live.js';
+import { investigatorSection, bindInvestigator } from './investigatorUi.js';
+import { duelSection, bindDuel } from './duelUi.js';
+import { liveSection, bindLive } from './liveUi.js';
+import { MAX_NOTES_PER_CALL, MAX_NOTE_CHARS, type LlmLabel } from './lib/noteLlm.js';
 
 // ---------- state ----------
 type Source = 'demo' | 'upload';

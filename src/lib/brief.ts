@@ -1,5 +1,5 @@
-import type { Analysis } from './analyze';
-import { CATEGORY_INFO, DESTINATIONS } from './routing';
+import type { Analysis } from './analyze.js';
+import { CATEGORY_INFO, DESTINATIONS } from './routing.js';
 
 /** Compact summary sent to the LLM: totals and the top recommendations (their texts name lines and shifts). Batch rows are never sent. */
 export interface BriefInput {

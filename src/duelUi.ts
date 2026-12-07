@@ -1,7 +1,7 @@
-import { hiddenCause, SABOTAGE_LINES, KIND_LABEL, operatorsOf, type CasePlant, type SabotageSpec, type SabotageKind } from './lib/rootCauses';
-import { PLANNER_MODEL, type TraceEvent, type Report, type Verdict } from './lib/investigator/agent';
-import type { DuelBoard, DuelScore } from './lib/investigator/duel';
-import type { Seal } from './lib/investigator/saboteur';
+import { hiddenCause, SABOTAGE_LINES, KIND_LABEL, operatorsOf, type CasePlant, type SabotageSpec, type SabotageKind } from './lib/rootCauses.js';
+import { PLANNER_MODEL, type TraceEvent, type Report, type Verdict } from './lib/investigator/agent.js';
+import type { DuelBoard, DuelScore } from './lib/investigator/duel.js';
+import type { Seal } from './lib/investigator/saboteur.js';
 import { heldout, dev, evalPlants } from '../docs/duel-eval.json';
 
 /**
@@ -179,7 +179,7 @@ function scoreboard(): string {
 // ---------------- behaviour ----------------
 /** The saboteur, the seal and the detective load on first use, not with the page. */
 const engine = async () => {
-  const [d, s] = await Promise.all([import('./lib/investigator/duel'), import('./lib/investigator/saboteur')]);
+  const [d, s] = await Promise.all([import('./lib/investigator/duel.js'), import('./lib/investigator/saboteur.js')]);
   return { ...d, ...s };
 };
 function paint() {

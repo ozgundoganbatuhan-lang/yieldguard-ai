@@ -1,4 +1,4 @@
-import type { Batch } from './types';
+import type { Batch } from './types.js';
 
 export const MAX_WASTE_COLS = 6;
 /** Canonical batch fields (the wasteN_kg / wasteN_note pairs follow them). */

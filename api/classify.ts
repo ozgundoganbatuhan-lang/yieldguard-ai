@@ -2,7 +2,7 @@
 // Optional Claude Haiku second reader for operator notes. Without ANTHROPIC_API_KEY it
 // answers `labels: null` and the browser keeps the rule-layer routing.
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { classifyNotes } from '../src/server/classifyHandler';
+import { classifyNotes } from '../src/server/classifyHandler.js';
 
 export default async function handler(req: IncomingMessage & { body?: unknown }, res: ServerResponse) {
   if (req.method !== 'POST') { res.statusCode = 405; res.setHeader('allow', 'POST'); return res.end(); }

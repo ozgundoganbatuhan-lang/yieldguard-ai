@@ -2,7 +2,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { PLANNER_MODEL, costUsd, type LlmClient, type LlmMessage } from '../lib/investigator/agent';
+import { PLANNER_MODEL, costUsd, type LlmClient, type LlmMessage } from '../lib/investigator/agent.js';
 
 /**
  * Node-side model clients for the investigator.

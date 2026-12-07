@@ -19,8 +19,9 @@ loss); its edge is the drift alarm. Details and every alarm: `docs/REAL_DATA.md`
 
 **Tagline (≤ 200 chars):** A per-batch mass balance exposes unrecorded yield loss in food processing and routes recorded waste up the food recovery ladder, with a person confirming every unsafe or unsure call.
 
-**Links:** repository, video and optional live demo: see "Founder fills before submit" at the end. Without a live URL:
-`npm install && npm start`, no key needed.
+**Links:** live demo https://yieldguard-ai-roan.vercel.app (public deployment runs the deterministic investigator, no AI key, no model calls;
+AI is available locally with a key: `ANTHROPIC_API_KEY=… npm start`). Repository and video: see "Founder fills before submit" at the end.
+Offline: `npm install && npm start`, no key needed.
 
 ---
 
@@ -158,6 +159,6 @@ typescript · vite · vitest · playwright · svg · naive-bayes · cusum · ant
 ## Founder fills before submit
 - [ ] Public GitHub repository URL (MIT; required) → Devpost repository field.
 - [ ] Video URL (2–3 min, own voice, YouTube/Vimeo; script `docs/VIDEO_SCRIPT.md`) → Devpost video field.
-- [ ] Optional live demo URL (Vercel with AI off, `AI_DAILY_CAP=0`, no key; `DEPLOY.md`) → Links.
+- [x] Live demo URL https://yieldguard-ai-roan.vercel.app (keyless: `YIELDGUARD_NO_LLM=1`, no `ANTHROPIC_API_KEY`; deterministic investigator; `DEPLOY.md`) → Links.
 
 Also on the form: Theme Track only; gallery order `docs/14-duel-reveal.png`, `docs/15-live-alarm.png`, `docs/01-overview.png`, `docs/05-batch-drawer.png`, `docs/07-model-card.png`, `docs/09-mobile.png`, `docs/architecture.png`; eligibility (students only, 13+, no company): individual entrant, master's student.

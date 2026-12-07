@@ -1,4 +1,4 @@
-import type { WasteCategory } from './types';
+import type { WasteCategory } from './types.js';
 /**
  * HELD-OUT TEST SET: 100 off-template operator notes (16 unsafe, 12 for each other stream),
  * including mixed Turkish-English notes, typos and abbreviations, and hard cases in both

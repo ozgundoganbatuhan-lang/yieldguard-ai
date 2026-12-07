@@ -1,5 +1,5 @@
-import type { WasteCategory } from './types';
-import { pick } from './rng';
+import type { WasteCategory } from './types.js';
+import { pick } from './rng.js';
 
 /**
  * Phrase pools that imitate how line operators actually write waste notes:

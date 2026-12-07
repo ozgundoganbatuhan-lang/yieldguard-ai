@@ -11,9 +11,9 @@
 //   expected process loss = this region's median unaccounted % over a calibration window (first N months),
 //     so hulls, moisture shrink and dust count as "normal" and only departures from them can alarm.
 // There is NO ground truth: NASS does not publish incidents. See docs/REAL_DATA.md.
-import { parseCsvRows } from './csv';
-import type { Batch } from './types';
-import { mulberry32 } from './rng';
+import { parseCsvRows } from './csv.js';
+import type { Batch } from './types.js';
+import { mulberry32 } from './rng.js';
 
 export const SHORT_TON_KG = 907.18474;
 export const THOUSAND_LB_KG = 453.59237;

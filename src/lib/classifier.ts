@@ -1,9 +1,9 @@
-import type { WasteCategory } from './types';
-import { CATEGORIES, makeNote, type PhraseSplit } from './notes';
-import { mulberry32 } from './rng';
-import { HANDWRITTEN_NOTES } from './handwritten';
-import { ruleClassify } from './noteRules';
-import { HELDOUT_NOTES } from './heldout';
+import type { WasteCategory } from './types.js';
+import { CATEGORIES, makeNote, type PhraseSplit } from './notes.js';
+import { mulberry32 } from './rng.js';
+import { HANDWRITTEN_NOTES } from './handwritten.js';
+import { ruleClassify } from './noteRules.js';
+import { HELDOUT_NOTES } from './heldout.js';
 
 /**
  * Multinomial Naive Bayes over unigrams + bigrams, trained in the browser in a

@@ -1,11 +1,11 @@
-import { analyze } from '../analyze';
-import { hiddenCause, type CasePlant, type PlantedCause } from '../rootCauses';
-import { runClaudeInvestigation, type LlmClient, type Report, type RootCause, type TraceEvent } from './agent';
-import { openCases, type Case } from './cases';
-import { runDetective, sweepCase } from './detective';
-import { names } from './scoring';
-import { toDataset, type Dataset } from './tools';
-import { sabotagedPlant, type SabotageSpec } from './saboteur';
+import { analyze } from '../analyze.js';
+import { hiddenCause, type CasePlant, type PlantedCause } from '../rootCauses.js';
+import { runClaudeInvestigation, type LlmClient, type Report, type RootCause, type TraceEvent } from './agent.js';
+import { openCases, type Case } from './cases.js';
+import { runDetective, sweepCase } from './detective.js';
+import { names } from './scoring.js';
+import { toDataset, type Dataset } from './tools.js';
+import { sabotagedPlant, type SabotageSpec } from './saboteur.js';
 
 /**
  * One duel: the sealed order is planted, the detector analyses the plant, the detective investigates every

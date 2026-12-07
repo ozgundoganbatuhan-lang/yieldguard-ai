@@ -1,6 +1,6 @@
-import type { WasteCategory } from './types';
-import { CATEGORIES } from './notes';
-import type { NoteDecision } from './classifier';
+import type { WasteCategory } from './types.js';
+import { CATEGORIES } from './notes.js';
+import type { NoteDecision } from './classifier.js';
 
 /** One model answer for one note. `hazard` is the model's separate food-safety flag. */
 export interface LlmLabel { category: WasteCategory; hazard: boolean }

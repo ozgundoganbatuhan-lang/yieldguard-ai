@@ -1,7 +1,7 @@
-import type { Batch, ProductType, WasteCategory, WasteEntry } from './types';
-import { mulberry32, gauss } from './rng';
-import { makeNote, VAGUE_NOTES } from './notes';
-import { pick } from './rng';
+import type { Batch, ProductType, WasteCategory, WasteEntry } from './types.js';
+import { mulberry32, gauss } from './rng.js';
+import { makeNote, VAGUE_NOTES } from './notes.js';
+import { pick } from './rng.js';
 
 /**
  * SYNTHETIC DEMO DATA. A fictional mid-size food plant with three lines and two

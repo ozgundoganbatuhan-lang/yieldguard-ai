@@ -1,7 +1,7 @@
-import type { Batch, WasteCategory } from './types';
-import { defaultModel, classifyNote, type NBModel, type NoteSource } from './classifier';
-import { combineWithLlm, type LlmLabel } from './noteLlm';
-import { CATEGORY_INFO, DESTINATIONS, type Destination } from './routing';
+import type { Batch, WasteCategory } from './types.js';
+import { defaultModel, classifyNote, type NBModel, type NoteSource } from './classifier.js';
+import { combineWithLlm, type LlmLabel } from './noteLlm.js';
+import { CATEGORY_INFO, DESTINATIONS, type Destination } from './routing.js';
 
 export interface Settings {
   /** Unaccounted loss above this % of input is always flagged. */

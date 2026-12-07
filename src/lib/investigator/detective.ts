@@ -1,6 +1,6 @@
-import { Investigation, ALPHA, type TraceEvent, type Report } from './agent';
-import { applyFilter, describeFilter, type Dataset, type Filter, type CompareResult, type CorrelateResult, type CounterfactualResult, type NotesResult } from './tools';
-import type { Case } from './cases';
+import { Investigation, ALPHA, type TraceEvent, type Report } from './agent.js';
+import { applyFilter, describeFilter, type Dataset, type Filter, type CompareResult, type CorrelateResult, type CounterfactualResult, type NotesResult } from './tools.js';
+import type { Case } from './cases.js';
 
 /**
  * The deterministic detective: the investigator's own tools and code-side guards, driven by a fixed

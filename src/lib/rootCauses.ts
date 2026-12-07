@@ -1,6 +1,6 @@
-import type { Batch, BatchContext } from './types';
-import { mulberry32, gauss, pick } from './rng';
-import { generateDemoBatches, batchId, DEMO_SEED, DEMO_DAYS, DEMO_START, DRIFT_START_DAY, DRIFT_MAX_PCT, LINES, type BatchSlot } from './synthetic';
+import type { Batch, BatchContext } from './types.js';
+import { mulberry32, gauss, pick } from './rng.js';
+import { generateDemoBatches, batchId, DEMO_SEED, DEMO_DAYS, DEMO_START, DRIFT_START_DAY, DRIFT_MAX_PCT, LINES, type BatchSlot } from './synthetic.js';
 
 /**
  * CASE PLANTS for the root-cause investigator. SYNTHETIC.

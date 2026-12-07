@@ -1,6 +1,6 @@
-import type { Batch } from './lib/types';
-import type { Settings } from './lib/analyze';
-import { runLive, driftLead, DEFAULT_LIVE, type LiveRun, type LiveStep } from './lib/live';
+import type { Batch } from './lib/types.js';
+import type { Settings } from './lib/analyze.js';
+import { runLive, driftLead, DEFAULT_LIVE, type LiveRun, type LiveStep } from './lib/live.js';
 
 /**
  * "Live shift alarm": replays the period batch by batch with no look-ahead (src/lib/live.ts) and shows

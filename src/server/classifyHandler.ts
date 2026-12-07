@@ -1,7 +1,7 @@
-import type { FallbackReason } from '../lib/brief';
-import { MAX_NOTES_PER_CALL, MAX_NOTE_CHARS, NOTE_SCHEMA, NOTE_SYSTEM_PROMPT, noteUserMessage, parseLlmLabels, type LlmLabel } from '../lib/noteLlm';
-import { reserveDailyAiCall } from './aiBudget';
-import { MODEL, rateLimited, ipLimit } from './briefHandler';
+import type { FallbackReason } from '../lib/brief.js';
+import { MAX_NOTES_PER_CALL, MAX_NOTE_CHARS, NOTE_SCHEMA, NOTE_SYSTEM_PROMPT, noteUserMessage, parseLlmLabels, type LlmLabel } from '../lib/noteLlm.js';
+import { reserveDailyAiCall } from './aiBudget.js';
+import { MODEL, rateLimited, ipLimit } from './briefHandler.js';
 
 /**
  * `labels` is null on every fallback: the client then keeps the rule-layer decision and shows

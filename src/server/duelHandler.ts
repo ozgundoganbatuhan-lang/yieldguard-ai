@@ -1,10 +1,10 @@
 import { join } from 'node:path';
-import type { TraceEvent } from '../lib/investigator/agent';
-import { duelBoard, investigateBlind } from '../lib/investigator/duel';
-import { normaliseSpec, sabotagedPlant, verifySeal } from '../lib/investigator/saboteur';
-import { anthropicClient, cachedClient } from './investigatorLlm';
-import { reserveDailyAiCall } from './aiBudget';
-import type { LlmClient } from '../lib/investigator/agent';
+import type { TraceEvent } from '../lib/investigator/agent.js';
+import { duelBoard, investigateBlind } from '../lib/investigator/duel.js';
+import { normaliseSpec, sabotagedPlant, verifySeal } from '../lib/investigator/saboteur.js';
+import { anthropicClient, cachedClient } from './investigatorLlm.js';
+import { reserveDailyAiCall } from './aiBudget.js';
+import type { LlmClient } from '../lib/investigator/agent.js';
 
 export type DuelWrite = (e: TraceEvent | { t: 'engine'; engine: string; reason?: string } | { t: 'line'; line: string }) => void;
 

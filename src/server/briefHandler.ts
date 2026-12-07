@@ -1,5 +1,5 @@
-import { deterministicBrief, SYSTEM_PROMPT, type BriefInput, type FallbackReason } from '../lib/brief';
-import { reserveDailyAiCall } from './aiBudget';
+import { deterministicBrief, SYSTEM_PROMPT, type BriefInput, type FallbackReason } from '../lib/brief.js';
+import { reserveDailyAiCall } from './aiBudget.js';
 
 export const MODEL = 'claude-haiku-5-5';
 export interface BriefResponse { source: string; text: string; note?: string; limit?: 'ip' | 'daily'; reason?: FallbackReason }

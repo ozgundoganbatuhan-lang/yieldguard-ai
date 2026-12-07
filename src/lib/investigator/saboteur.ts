@@ -1,5 +1,5 @@
-import { mulberry32, pick } from '../rng';
-import { generateCasePlant, operatorsOf, SABOTAGE_LINES, KIND_LABEL, type CasePlant, type SabotageKind, type SabotageSpec } from '../rootCauses';
+import { mulberry32, pick } from '../rng.js';
+import { generateCasePlant, operatorsOf, SABOTAGE_LINES, KIND_LABEL, type CasePlant, type SabotageKind, type SabotageSpec } from '../rootCauses.js';
 
 /**
  * "Break the plant yourself": a judge (or the seeded saboteur below) writes one hidden cause into a fresh
@@ -8,10 +8,10 @@ import { generateCasePlant, operatorsOf, SABOTAGE_LINES, KIND_LABEL, type CasePl
  *
  * The saboteur here is a seeded random generator, not a language model: no API call, no cost.
  */
-export type { SabotageSpec, SabotageKind } from '../rootCauses';
+export type { SabotageSpec, SabotageKind } from '../rootCauses.js';
 
 export const SABOTAGE_KINDS: SabotageKind[] = ['supplier_lot', 'operator_changeover', 'process_drift'];
-export { KIND_LABEL } from '../rootCauses';
+export { KIND_LABEL } from '../rootCauses.js';
 /** Magnitudes the saboteur draws from (pp of input on the affected batches). */
 export const MAGNITUDES = [0.6, 1.0, 1.5, 2.0, 2.5] as const;
 

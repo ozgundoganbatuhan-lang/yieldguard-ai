@@ -15,3 +15,4 @@ coverage/
 .DS_Store
 .cache/
 docs/video/draft/
+.vercel
