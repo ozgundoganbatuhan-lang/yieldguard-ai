@@ -16,3 +16,5 @@ coverage/
 .cache/
 docs/video/draft/
 .vercel
+docs/video/final/*.mp4
+docs/video/final/frames/

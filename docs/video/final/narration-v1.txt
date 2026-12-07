@@ -1,0 +1,18 @@
+YieldGuard final cut v1 (2:45): timed narration. Voice in the cut: Google Cloud TTS Chirp 3 HD 'Charon' (disclosed). Re-voice by reading each block inside its window.
+
+[0:00.4–0:25.3] (duel) Break the plant yourself. I hide a problem in a synthetic food plant: one wet supplier lot on the bakery line, losing food that nobody writes down. The order is sealed with a SHA-256 hash before the detective sees a single batch. Released blind, it names the lot. Break the seal: the hash matches. Caught. On 200 held-out sabotages, it caught 171, with two false alarms.
+
+[0:25.7–0:42.0] (hero) YieldGuard closes the mass balance on every batch. What goes in must come out as product, known process loss, or logged waste. The gap is food that left with no record. In this synthetic plant, that is 2,458 kilograms in six weeks, invisible to any waste report.
+
+[0:42.4–1:08.7] (live) Now the same signals, with no hindsight. We replay 216 batches; each one is judged when it closes, using only earlier batches. On the salad night shift, a slow drift raises the alarm seven batches before any batch crosses the 2.5 percent tolerance. That is a worn blade, caught while the shift can still change it. Live F1 is 0.93, a little lower than with hindsight, and we report both.
+
+[1:09.1–1:33.8] (inv) Then: why? This is a recorded run of our root-cause agent. Claude Opus proposes four hypotheses, and plain code computes every statistic. Operator, supplier lot and the night shift are rejected. A worn cutter blade is confirmed, worth about 171 kilograms a month. On ten seeded plants, the agent found 20 of 20 planted causes, with one extra cause confirmed.
+
+[1:34.2–1:43.3] (route) Recorded waste is routed up the food recovery hierarchy, prevention first. Unsafe food never goes to people or animals, and a person confirms every unsure call.
+
+[1:43.7–2:17.0] (real) Synthetic plants are easy, so we also tested real data: 110 months of public USDA soybean-crush mass balances. On the held-out years, 2022 to 2026, it raised two alarms in 348 region-months, and caught 74 of 100 hidden slow drifts. To be honest, it is weaker here. For one-month losses it is no better than a plain tolerance: F1 0.65 versus 0.68. On real data, its edge is the drift alarm.
+
+[2:17.4–2:36.4] (impact) Why it matters: Eurostat counts more than 11 million tonnes of food wasted in EU processing and manufacturing in 2024. At FAO's average of 2.06 tonnes of CO2 equivalent per tonne, every one percent of that is 110,000 tonnes of food, and about 227,000 tonnes of CO2 equivalent.
+
+[2:36.8–2:44.5] (close) YieldGuard runs in a browser, on the CSV a plant already exports, with no key. Find the food your plant lost, but never logged.
+

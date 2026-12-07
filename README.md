@@ -46,7 +46,7 @@ the plant's tolerance, and lets you attack the detector to see whether it really
 | **Real data:** 110 months of USDA soybean-crush mass balances, held out 2022–26 | **74 of 100** hidden slow drifts caught with 1.9 false alarms per 348 region-months; for one-month losses no better than a plain tolerance (F1 0.65 vs 0.68 at 3 %) | `npm run eval:real` |
 | Note reader, 100 held-out notes written by a separate session | 89 % correct, 16 of 16 unsafe notes caught | `npx tsx scripts/eval-notes.ts report` |
 | Root-cause agent (Claude Opus 5.5 + deterministic stats tools), 10 plants | 20 of 20 planted causes, 1 false cause | recorded runs replay offline |
-| Tests | **146** unit (Vitest) + **17** end-to-end (Playwright) | `npm test`, `npm run e2e` |
+| Tests | **147** unit (Vitest) + **17** end-to-end (Playwright) | `npm test`, `npm run e2e` |
 
 All evaluations run offline for $0 (recorded model answers are replayed). Real-data method and every alarm:
 [docs/REAL_DATA.md](docs/REAL_DATA.md).
@@ -94,7 +94,7 @@ and has a labelled rule-based fallback.
 
 ```bash
 npm install && npm start   # http://localhost:5173
-npm test && npm run e2e    # 146 unit + 17 end-to-end tests
+npm test && npm run e2e    # 147 unit + 17 end-to-end tests
 ```
 
 Claude is optional: set `ANTHROPIC_API_KEY` server-side; without it every AI feature falls back to a labelled rule engine.

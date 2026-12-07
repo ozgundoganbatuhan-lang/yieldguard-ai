@@ -1,0 +1,213 @@
+1
+00:00:00,540 --> 00:00:01,900
+Break the plant yourself.
+
+2
+00:00:01,900 --> 00:00:04,360
+I hide a problem in a synthetic food plant:
+
+3
+00:00:04,360 --> 00:00:07,020
+one wet supplier lot on the bakery line,
+
+4
+00:00:07,020 --> 00:00:09,380
+losing food that nobody writes down.
+
+5
+00:00:09,380 --> 00:00:14,380
+The order is sealed with a SHA-256 hash
+before the detective sees a single batch.
+
+6
+00:00:14,380 --> 00:00:17,140
+Released blind, it names the lot.
+
+7
+00:00:17,140 --> 00:00:19,440
+Break the seal: the hash matches.
+
+8
+00:00:19,440 --> 00:00:23,420
+Caught. On 200 held-out
+sabotages, it caught 171,
+
+9
+00:00:23,420 --> 00:00:24,900
+with two false alarms.
+
+10
+00:00:26,140 --> 00:00:28,400
+YieldGuard closes the mass
+balance on every batch.
+
+11
+00:00:28,400 --> 00:00:31,420
+What goes in must come out as
+product, known process loss,
+
+12
+00:00:31,420 --> 00:00:35,000
+or logged waste. The gap is
+food that left with no record.
+
+13
+00:00:35,000 --> 00:00:40,280
+In this synthetic plant, that
+is 2,458 kilograms in six weeks,
+
+14
+00:00:40,280 --> 00:00:41,860
+invisible to any waste report.
+
+15
+00:00:42,362 --> 00:00:44,920
+Now the same signals, with no hindsight.
+
+16
+00:00:44,920 --> 00:00:47,460
+We replay 216 batches;
+
+17
+00:00:47,460 --> 00:00:50,940
+each one is judged when it closes,
+using only earlier batches.
+
+18
+00:00:50,940 --> 00:00:56,540
+On the salad night shift, a slow drift raises
+the alarm seven batches before any batch
+
+19
+00:00:56,540 --> 00:00:59,280
+crosses the 2.5 percent tolerance.
+
+20
+00:00:59,280 --> 00:01:02,960
+That is a worn blade, caught while
+the shift can still change it.
+
+21
+00:01:02,960 --> 00:01:07,420
+Live F1 is 0.93, a little
+lower than with hindsight,
+
+22
+00:01:07,420 --> 00:01:08,500
+and we report both.
+
+23
+00:01:09,086 --> 00:01:13,860
+Then: why? This is a recorded
+run of our root-cause agent.
+
+24
+00:01:13,860 --> 00:01:19,240
+Claude Opus proposes four hypotheses,
+and plain code computes every statistic.
+
+25
+00:01:19,240 --> 00:01:23,000
+Operator, supplier lot and
+the night shift are rejected.
+
+26
+00:01:23,000 --> 00:01:27,820
+A worn cutter blade is confirmed,
+worth about 171 kilograms a month.
+
+27
+00:01:27,820 --> 00:01:31,840
+On ten seeded plants, the agent
+found 20 of 20 planted causes,
+
+28
+00:01:31,840 --> 00:01:33,380
+with one extra cause confirmed.
+
+29
+00:01:34,150 --> 00:01:37,200
+Recorded waste is routed up
+the food recovery hierarchy,
+
+30
+00:01:37,200 --> 00:01:41,000
+prevention first. Unsafe food
+never goes to people or animals,
+
+31
+00:01:41,000 --> 00:01:43,060
+and a person confirms every unsure call.
+
+32
+00:01:44,160 --> 00:01:47,680
+Synthetic plants are easy,
+so we also tested real data:
+
+33
+00:01:47,680 --> 00:01:52,440
+110 months of public USDA
+soybean-crush mass balances.
+
+34
+00:01:52,440 --> 00:01:59,560
+On the held-out years, 2022 to 2026, it
+raised two alarms in 348 region-months,
+
+35
+00:01:59,560 --> 00:02:02,500
+and caught 74 of 100 hidden slow drifts.
+
+36
+00:02:02,500 --> 00:02:05,880
+To be honest, it is weaker here.
+
+37
+00:02:05,880 --> 00:02:09,320
+For one-month losses it is no
+better than a plain tolerance:
+
+38
+00:02:09,320 --> 00:02:13,840
+F1 0.65 versus 0.68.
+
+39
+00:02:13,840 --> 00:02:16,760
+On real data, its edge is the drift alarm.
+
+40
+00:02:17,382 --> 00:02:22,480
+Why it matters: Eurostat counts more than 11
+million tonnes of food wasted in EU processing
+
+41
+00:02:22,480 --> 00:02:24,480
+and manufacturing in 2024.
+
+42
+00:02:24,480 --> 00:02:29,980
+At FAO's average of 2.06 tonnes
+of CO2 equivalent per tonne,
+
+43
+00:02:29,980 --> 00:02:32,800
+every one percent of that
+is 110,000 tonnes of food,
+
+44
+00:02:32,800 --> 00:02:36,200
+and about 227,000 tonnes of CO2 equivalent.
+
+45
+00:02:37,280 --> 00:02:40,420
+YieldGuard runs in a browser, on
+the CSV a plant already exports,
+
+46
+00:02:40,420 --> 00:02:43,520
+with no key. Find the food your plant lost,
+
+47
+00:02:43,520 --> 00:02:44,160
+but never logged.
+

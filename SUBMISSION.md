@@ -44,7 +44,7 @@ rate, drift delay and the share of alarms the line lead confirms.
    **Release the detective**, **Break the seal** → Caught / Escaped, false alarms, *✓ hash matches*.
 3. **LIVE shift alarm:** **Replay as live** → alarms appear as their batches close; click one for its mass balance.
 4. **05 Flagged batches** → **L3-261104-N** (waterfall + evidence). **07 Model card**: F1 0.952 vs 0.743; note reader 89%.
-5. `npm test` (146), `npm run e2e` (17), `npm run eval:real` (real USDA data), `npm run eval:live`, `npm run eval:duel`, `npm run eval:seeds`: offline, $0.
+5. `npm test` (147), `npm run e2e` (17), `npm run eval:real` (real USDA data), `npm run eval:live`, `npm run eval:duel`, `npm run eval:seeds`: offline, $0.
 
 ## Judging criteria → evidence
 
@@ -53,7 +53,7 @@ Weights from the rules page (Theme rubric, 100 points).
 | Criterion (weight) | Evidence | Where |
 |---|---|---|
 | Impact on the waste problem (35 %) | Targets food loss at the source and makes the unrecorded part measurable in kg; a live alarm turns it into same-shift action. Synthetic demo: 2,458 kg unaccounted of 289.5 t (0.85 %); 12.7 t/month of recorded waste could leave landfill, 3.3 t of it fit to feed people, assuming everything goes to mixed waste today. No real-plant impact is claimed. **Real data:** USDA soybean crush 2017–2026 (public domain): 2 alarms in 348 held-out region-months and 74/100 hidden drifts caught; for one-month losses no better than a plain tolerance (F1 0.65 vs 0.68 at 3 %); scale from Eurostat (11 Mt/yr EU manufacturing food waste) and FAO (2.06 t CO₂e/t). | KPI strip; section 04; `docs/REAL_DATA.md`; pilot table below |
-| Technical execution (25 %) | Mass balance; median/MAD z-score, clipped per-shift CUSUM with a run rule, output > input check: F1 0.952 (demo), 0.945 mean over 100 seeded plants, with baseline and ablation. Live mode with no look-ahead: F1 0.933 (demo), 0.919 (100 plants), 2.76 false alarms per plant per six weeks. Sealed sabotage duel: 171/200 held-out, 2 false alarms. Note reader: 89 % on 100 held-out notes, 16/16 unsafe. Root-cause agent (Claude Opus 5.5 + deterministic stats tools): 20/20 planted causes, 1 false cause. Real USDA crush data (held-out 2022–26): 0.6 % alarm rate, live F1 0.43 / 0.65 at hidden 2 % / 3 % losses. 146 unit + 17 e2e tests. | Model card; LIVE; section 09; `npm run eval:*` |
+| Technical execution (25 %) | Mass balance; median/MAD z-score, clipped per-shift CUSUM with a run rule, output > input check: F1 0.952 (demo), 0.945 mean over 100 seeded plants, with baseline and ablation. Live mode with no look-ahead: F1 0.933 (demo), 0.919 (100 plants), 2.76 false alarms per plant per six weeks. Sealed sabotage duel: 171/200 held-out, 2 false alarms. Note reader: 89 % on 100 held-out notes, 16/16 unsafe. Root-cause agent (Claude Opus 5.5 + deterministic stats tools): 20/20 planted causes, 1 false cause. Real USDA crush data (held-out 2022–26): 0.6 % alarm rate, live F1 0.43 / 0.65 at hidden 2 % / 3 % losses. 147 unit + 17 e2e tests. | Model card; LIVE; section 09; `npm run eval:*` |
 | Feasibility and deployability (20 %) | Runs in a browser on a CSV plants already export (Excel/MES), ~66 kB gzipped JS, no install, no upload, no key; LLM optional behind a daily cost cap; a person confirms every unsure or safety-flagged note. | "Your CSV" tab; `DEPLOY.md` |
 | Presentation and demo clarity (20 %) | Every flag explains itself with its numbers; every AI output carries a source label; judges can attack the detector themselves. | Batch drawer; section 09; `docs/VIDEO_SCRIPT.md` |
 
@@ -107,7 +107,7 @@ limit and a global cap of 40 calls per UTC day, each with a labelled fallback. T
 (Claude Opus 5.5 plans, eight plain-TypeScript tools, 12-turn cap); every live response is cached by request hash, so tests and
 evaluation replay offline (total live spend for development and evaluation: $4.07). The duel uses a canonical JSON order, a
 128-bit nonce and SHA-256; its rules were tuned on 100 dev seeds, frozen, then scored once on 200 held-out seeds.
-Tests: 146 Vitest + 17 Playwright (incl. a full sealed duel and the live replay).
+Tests: 147 Vitest + 17 Playwright (incl. a full sealed duel and the live replay).
 
 ## Challenges we ran into
 

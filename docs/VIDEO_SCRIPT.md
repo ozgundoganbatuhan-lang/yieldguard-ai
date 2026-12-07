@@ -1,5 +1,7 @@
 # Demo video script: YieldGuard (target 2:50, rule 2–3 min)
 
+> **Final cut v1 (7 Dec 2026):** recorded from the live public site, 2:45, synthetic narration (Google Cloud TTS Chirp 3 HD "Charon"; the official Arbiter pages do not forbid an AI voice, and it is disclosed). Its timed script is `docs/video/final/narration-v1.txt`, subtitles `docs/video/final/yieldguard-v1.srt`. The table below is the earlier own-voice plan.
+
 Recording setup: 1440×900 browser window, `npm start`, light mode, presenter's own voice (no synthetic voice in the final cut). Speak calmly, about 125 words a minute; the voice-over is about 330 words.
 
 **The first 20 seconds carry the differentiator:** judges can attack the detector (sealed sabotage), and the alarm works during the shift, not at month-end.
