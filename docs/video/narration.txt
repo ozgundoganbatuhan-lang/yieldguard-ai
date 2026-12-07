@@ -1,0 +1,19 @@
+YieldGuard demo video: voice-over (target 2:40, rule 2-3 min). Founder's own voice. Follows docs/VIDEO_SCRIPT.md.
+
+[0:00–0:20] I just hid a problem in a food plant: a wet supplier lot, losing food nobody writes down. The order is sealed with a hash before the detective looks. Blind, it names the lot. The seal matches. Caught. It catches 171 of 200 held-out sabotages, and it can raise the alarm during the shift.
+
+[0:20–0:38] YieldGuard closes the mass balance on every batch. This synthetic plant has a bakery, a salad line and a yogurt line: six weeks, 216 batches. The red sliver is food that left without a record, about 2.5 tonnes, invisible to any waste report.
+
+[0:38–1:02] Now replay the six weeks as the shift lead lived them. Each batch is judged when it closes, using only earlier batches. On the salad night shift a slow drift raises the alarm seven batches before any batch crosses the plant's tolerance. That is a worn blade caught while there is still time to change it.
+
+[1:02–1:20] Every flag explains itself: which signal, which line and shift, which numbers. A spike on the dairy night shift: 7.1 percent unaccounted against a half-percent median. Below are the operators' own notes, sorted by a food-safety lexicon.
+
+[1:20–1:38] Then it says what to do, prevention first: cut the Friday bakery overrun and book a food-bank pickup. 12.7 tonnes a month can leave landfill, and unsafe food never reaches people or animals. A person confirms every unsure call.
+
+[1:38–1:58] Then we ask why. Claude Opus states four hypotheses, and code tests each one. Operator, lot and shift are rejected; the worn blade is confirmed, 171 kilograms a month. Twenty of twenty planted causes found.
+
+[1:58–2:16] We score ourselves on synthetic plants. A plain tolerance gets an F1 of 0.74; ours gets 0.95, and 0.92 across a hundred plants even with no hindsight at all. Notes route at 89 percent on held-out notes, every unsafe one caught.
+
+[2:16–2:30] Claude Haiku writes the shift handover from totals only. If the model fails, rules write it, and the label says so.
+
+[2:30–2:40] YieldGuard. Find the food your plant lost but never logged. It runs in a browser on the CSV you already have.

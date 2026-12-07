@@ -1,0 +1,26 @@
+{
+  "budget_usd": 12,
+  "total_usd": 4.0682,
+  "calls": 140,
+  "by_model": {
+    "claude-opus-5-5": 4.0639,
+    "claude-haiku-5-5": 0.0043
+  },
+  "runs": [
+    {
+      "at": "2026-12-04T22:11:38.385Z",
+      "label": "eval-investigator seeds 2",
+      "usd": 0.4778
+    },
+    {
+      "at": "2026-12-04T22:23:02.881Z",
+      "label": "eval-investigator seeds 1,2,3,4,5,6,7,8,9,10",
+      "usd": 3.3572
+    },
+    {
+      "at": "2026-12-04T22:30:07.195Z",
+      "label": "eval-investigator seeds 1,2,3,4,5,6,7,8,9,10",
+      "usd": 0.2331
+    }
+  ]
+}

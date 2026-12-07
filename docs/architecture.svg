@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>YieldGuard architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3d4a45"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f7a52"/></marker>
+    <style>
+      .lane{fill:#fbfaf6;stroke:#d9d4c7;stroke-width:1.5}
+      .lt{font-size:13px;font-weight:700;letter-spacing:.08em;fill:#6b7570}
+      .box{fill:#fff;stroke:#2b3531;stroke-width:1.5}
+      .hi{fill:#e3efe7;stroke:#1f7a52;stroke-width:2}
+      .warn{fill:#fbece7;stroke:#c2462b;stroke-width:2}
+      .t{font-size:15px;font-weight:600;fill:#1b2420}
+      .s{font-size:12px;fill:#56615c}
+      .e{stroke:#3d4a45;stroke-width:1.6;fill:none;marker-end:url(#a)}
+      .eg{stroke:#1f7a52;stroke-width:1.8;fill:none;stroke-dasharray:6 4;marker-end:url(#ag)}
+      .el{font-size:11.5px;fill:#1f7a52;font-weight:600}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f4f2ec"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#1b2420">YieldGuard — architecture</text>
+  <text x="40" y="68" font-size="13.5" fill="#56615c">All analysis runs in the browser on batch rows; only totals and top recommendations reach the optional Claude brief; a rule-based fallback is labelled.</text>
+
+  <rect class="lane" x="30" y="92" width="1140" height="320" rx="14"/>
+  <text class="lt" x="50" y="118">BROWSER · src/lib (vanilla TypeScript, no framework, works offline)</text>
+  <rect class="lane" x="30" y="430" width="700" height="180" rx="14"/>
+  <text class="lt" x="50" y="456">SERVER · src/server/briefHandler.ts (Vite middleware or Vercel api/brief.ts)</text>
+  <rect class="lane" x="750" y="430" width="420" height="180" rx="14"/>
+  <text class="lt" x="770" y="456">EXTERNAL · optional</text>
+
+  <!-- inputs -->
+  <rect x="50" y="140" width="190" height="80" rx="10" fill="#1b2420"/>
+  <text x="66" y="170" font-size="14.5" font-weight="600" fill="#fff">One-click demo</text><text x="66" y="190" font-size="12" fill="#cfd8d3">synthetic.ts · seeded plant,</text><text x="66" y="206" font-size="12" fill="#cfd8d3">216 batches, ground truth</text>
+  <rect class="box" x="50" y="240" width="190" height="80" rx="10"/>
+  <text class="t" x="66" y="270">Your CSV</text><text class="s" x="66" y="290">csv.ts · column mapping,</text><text class="s" x="66" y="306">nothing uploaded</text>
+
+  <!-- core -->
+  <rect class="hi" x="280" y="140" width="220" height="80" rx="10"/>
+  <text class="t" x="296" y="170">Mass balance per batch</text><text class="s" x="296" y="190">input − product − process loss</text><text class="s" x="296" y="206">− recorded waste = unaccounted</text>
+
+  <rect class="hi" x="280" y="240" width="220" height="80" rx="10"/>
+  <text class="t" x="296" y="270">Note reader</text><text class="s" x="296" y="290">safety lexicon + Naive Bayes, 8 streams</text><text class="s" x="296" y="306">unsure / safety hint → human queue</text>
+
+  <rect class="warn" x="540" y="140" width="210" height="80" rx="10"/>
+  <text class="t" x="556" y="170">Detectors</text><text class="s" x="556" y="190">median/MAD z (spikes) · CUSUM</text><text class="s" x="556" y="206">per line+shift (drift) · impossibles</text>
+
+  <rect class="hi" x="540" y="240" width="210" height="80" rx="10"/>
+  <text class="t" x="556" y="270">Recovery routing</text><text class="s" x="556" y="290">EPA hierarchy · unsafe food never</text><text class="s" x="556" y="306">to people or animals</text>
+
+  <rect class="box" x="790" y="190" width="170" height="80" rx="10"/>
+  <text class="t" x="806" y="220">Ranked actions</text><text class="s" x="806" y="240">by rung × kg/month</text><text class="s" x="806" y="256">+ evidence per flag</text>
+
+  <rect class="box" x="990" y="140" width="160" height="180" rx="10"/>
+  <text class="t" x="1006" y="170">Dashboard</text>
+  <text class="s" x="1006" y="194">KPIs</text><text class="s" x="1006" y="212">mass-balance bars</text><text class="s" x="1006" y="230">timeline + flags</text><text class="s" x="1006" y="248">batch drawer</text><text class="s" x="1006" y="266">model card</text><text class="s" x="1006" y="284">shift brief</text>
+
+  <rect class="box" x="790" y="336" width="360" height="62" rx="10"/>
+  <text class="t" x="806" y="361">Brief panel: Claude text or deterministic brief</text><text class="s" x="806" y="381">brief.ts fallback when no key, cap hit or API error</text>
+
+  <path class="e" d="M240 180H278"/><path class="e" d="M240 280H260V190H278"/><path class="e" d="M240 290H278"/>
+  <path class="e" d="M500 180H538"/><path class="e" d="M500 280H538"/>
+  <path class="e" d="M750 180H770V220H788"/><path class="e" d="M750 280H770V240H788"/>
+  <path class="e" d="M960 230H988"/>
+  <path class="e" d="M1070 336V322"/>
+
+  <!-- server -->
+  <rect class="box" x="50" y="476" width="660" height="114" rx="10"/>
+  <text class="t" x="70" y="506">POST /api/brief</text>
+  <text class="s" x="70" y="530">• totals + top recommendations only (no batch rows) · schema validation · size cap</text>
+  <text class="s" x="70" y="550">• per-IP limit + daily cost cap (AI_DAILY_CAP) · key never reaches the browser</text>
+  <text class="s" x="70" y="570">• timeout / error → reason: "model_error" → UI label "rules (model error)"</text>
+
+  <rect class="hi" x="770" y="476" width="380" height="114" rx="10"/>
+  <text class="t" x="790" y="506">Anthropic Messages API</text>
+  <text class="s" x="790" y="530">claude-haiku-5-5</text>
+  <text class="s" x="790" y="550">writes the shift-handover brief</text>
+  <text class="s" x="790" y="570">from totals + top actions</text>
+
+  <path class="eg" d="M875 270V328H765V424H640V474"/><text class="el" x="570" y="419">totals</text>
+  <path class="eg" d="M710 533H768"/>
+  <path class="eg" d="M700 476V406H960V400"/><text class="el" x="708" y="468">brief text</text>
+</svg>

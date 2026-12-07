@@ -1,0 +1,78 @@
+{
+  "note": "Synthetic plants only. Live = every batch judged only on batches that closed before it (src/lib/live.ts).",
+  "settings": {
+    "tolerancePct": 2.5,
+    "zThreshold": 3.5,
+    "cusumK": 0.5,
+    "cusumH": 5,
+    "reviewBelow": 0.6,
+    "window": 30,
+    "warmup": 8
+  },
+  "demo": {
+    "batches": 216,
+    "live": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9545454545454546,
+      "f1": 0.9333333333333332,
+      "tp": 21,
+      "fp": 2,
+      "fn": 1
+    },
+    "retrospective": {
+      "f1": 0.9523809523809523,
+      "tp": 20,
+      "fp": 0,
+      "fn": 2
+    },
+    "tolerance": {
+      "f1": 0.7428571428571429,
+      "tp": 13,
+      "fp": 0,
+      "fn": 9
+    },
+    "drift": {
+      "firstAlarm": "L2-261028-N",
+      "firstOver": "L2-261105-N",
+      "leadBatches": 7
+    },
+    "falseAlarms": [
+      {
+        "id": "L2-261028-N",
+        "kinds": [
+          "drift"
+        ],
+        "pct": 2.217
+      },
+      {
+        "id": "L2-261029-N",
+        "kinds": [
+          "drift"
+        ],
+        "pct": 1.415
+      }
+    ]
+  },
+  "seeds": {
+    "from": 1000,
+    "to": 1099,
+    "f1": {
+      "live": 0.919,
+      "retrospective": 0.945,
+      "tolerance": 0.775,
+      "liveMin": 0.667
+    },
+    "falseAlarmsPerPlant": 2.76,
+    "weeksPerPlant": 6,
+    "driftLeadBatches": {
+      "n": 100,
+      "noDriftAlarm": 0,
+      "min": -2,
+      "p25": 1,
+      "median": 3,
+      "p75": 5,
+      "max": 17,
+      "alarmFirstOrSame": 96
+    }
+  }
+}

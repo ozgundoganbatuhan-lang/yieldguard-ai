@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:02,615
+I just hid a
+problem in a food plant:
+
+2
+00:00:02,615 --> 00:00:06,219
+a wet supplier lot,
+losing food nobody writes down.
+
+3
+00:00:06,219 --> 00:00:10,389
+The order is sealed with a
+hash before the detective looks.
+
+4
+00:00:10,389 --> 00:00:13,357
+Blind, it names the
+lot. The seal matches.
+
+5
+00:00:13,357 --> 00:00:20,000
+Caught. It catches 171 of 200 held-out
+sabotages, and it can raise the alarm during the shift.
+
+6
+00:00:20,000 --> 00:00:23,766
+YieldGuard closes the
+mass balance on every batch.
+
+7
+00:00:23,766 --> 00:00:28,736
+This synthetic plant has a
+bakery, a salad line and a yogurt line:
+
+8
+00:00:28,736 --> 00:00:38,000
+six weeks, 216 batches. The red sliver is food that left
+without a record, about 2.5 tonnes, invisible to any waste report.
+
+9
+00:00:38,000 --> 00:00:42,306
+Now replay the six weeks as
+the shift lead lived them.
+
+10
+00:00:42,306 --> 00:00:47,409
+Each batch is judged when it
+closes, using only earlier batches.
+
+11
+00:00:47,409 --> 00:00:56,658
+On the salad night shift a slow drift raises the alarm
+seven batches before any batch crosses the plant's tolerance.
+
+12
+00:00:56,658 --> 00:01:02,000
+That is a worn blade caught while
+there is still time to change it.
+
+13
+00:01:02,000 --> 00:01:08,026
+Every flag explains itself: which
+signal, which line and shift, which numbers.
+
+14
+00:01:08,026 --> 00:01:10,575
+A spike on the
+dairy night shift:
+
+15
+00:01:10,575 --> 00:01:14,747
+7.1 percent unaccounted
+against a half-percent median.
+
+16
+00:01:14,747 --> 00:01:20,000
+Below are the operators' own
+notes, sorted by a food-safety lexicon.
+
+17
+00:01:20,000 --> 00:01:23,375
+Then it says what to
+do, prevention first:
+
+18
+00:01:23,375 --> 00:01:28,036
+cut the Friday bakery overrun
+and book a food-bank pickup.
+
+19
+00:01:28,036 --> 00:01:35,107
+12.7 tonnes a month can leave landfill, and
+unsafe food never reaches people or animals.
+
+20
+00:01:35,107 --> 00:01:38,000
+A person confirms
+every unsure call.
+
+21
+00:01:38,000 --> 00:01:45,586
+Then we ask why. Claude Opus states
+four hypotheses, and code tests each one.
+
+22
+00:01:45,586 --> 00:01:49,232
+Operator, lot and
+shift are rejected;
+
+23
+00:01:49,232 --> 00:01:54,256
+the worn blade is
+confirmed, 171 kilograms a month.
+
+24
+00:01:54,256 --> 00:01:58,000
+Twenty of twenty
+planted causes found.
+
+25
+00:01:58,000 --> 00:02:01,134
+We score ourselves
+on synthetic plants.
+
+26
+00:02:01,134 --> 00:02:04,107
+A plain tolerance
+gets an F1 of 0.74;
+
+27
+00:02:04,107 --> 00:02:10,455
+ours gets 0.95, and 0.92 across a
+hundred plants even with no hindsight at all.
+
+28
+00:02:10,455 --> 00:02:16,000
+Notes route at 89 percent on
+held-out notes, every unsafe one caught.
+
+29
+00:02:16,000 --> 00:02:22,877
+Claude Haiku writes the
+shift handover from totals only.
+
+30
+00:02:22,877 --> 00:02:30,000
+If the model fails, rules
+write it, and the label says so.
+
+31
+00:02:30,000 --> 00:02:35,463
+YieldGuard. Find the food
+your plant lost but never logged.
+
+32
+00:02:35,463 --> 00:02:40,000
+It runs in a browser on
+the CSV you already have.

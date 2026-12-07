@@ -1,0 +1,1849 @@
+{
+  "source": "USDA NASS, Fats and Oils: Oilseed Crushings, Production, Consumption and Stocks (public domain, US Government work)",
+  "sourceUrl": "https://esmis.nal.usda.gov/publication/fats-and-oils-oilseed-crushings-production-consumption-and-stocks",
+  "months": {
+    "first": "2017-08",
+    "last": "2026-10",
+    "count": 110
+  },
+  "regions": [
+    "Illinois",
+    "Iowa",
+    "North Central",
+    "North and East",
+    "South, West and Pacific",
+    "West Central"
+  ],
+  "split": {
+    "calibrationMonthsPerRegion": 12,
+    "developmentEnd": "2021-12-31",
+    "development": 240,
+    "heldOut": 348
+  },
+  "calibratedGapPct": {
+    "Illinois": 7.634,
+    "Iowa": 6.503,
+    "North Central": 6.835,
+    "North and East": 7.027,
+    "South, West and Pacific": 7.975,
+    "West Central": 6.587
+  },
+  "usTotal": {
+    "medianGapPct": 6.861,
+    "medianMillfeedPct": 5.066
+  },
+  "profile": {
+    "dataQualityPct": 4,
+    "cusumK": 1,
+    "cusumH": 12,
+    "zThreshold": 3.5
+  },
+  "profileDevF1": 0.483,
+  "variants": [
+    {
+      "name": "shipped defaults, fixed expected loss",
+      "mode": "fixed",
+      "settings": {
+        "tolerancePct": 2.5,
+        "zThreshold": 3.5,
+        "cusumK": 0.5,
+        "cusumH": 5,
+        "reviewBelow": 0.6,
+        "window": 30,
+        "warmup": 8
+      },
+      "untouched": {
+        "evaluated": 348,
+        "liveAlarms": 88,
+        "liveAlarmRate": 0.253,
+        "retrospectiveFlagged": 79,
+        "kinds": {
+          "data_quality": 78,
+          "spike": 1,
+          "drift": 8,
+          "threshold": 1
+        },
+        "alarms": [
+          {
+            "id": "WestCentra-2022-03",
+            "region": "West Central",
+            "month": "2022-03",
+            "unaccountedOverExpectedPct": -1.014,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2022-06",
+            "region": "Illinois",
+            "month": "2022-06",
+            "unaccountedOverExpectedPct": -2.825,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2022-07",
+            "region": "North Central",
+            "month": "2022-07",
+            "unaccountedOverExpectedPct": -1.64,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2022-08",
+            "region": "Illinois",
+            "month": "2022-08",
+            "unaccountedOverExpectedPct": -1.95,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2022-08",
+            "region": "North Central",
+            "month": "2022-08",
+            "unaccountedOverExpectedPct": -1.064,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2022-12",
+            "region": "West Central",
+            "month": "2022-12",
+            "unaccountedOverExpectedPct": -1.386,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-01",
+            "region": "Illinois",
+            "month": "2023-01",
+            "unaccountedOverExpectedPct": -2.4,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2023-02",
+            "region": "Iowa",
+            "month": "2023-02",
+            "unaccountedOverExpectedPct": -1.435,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-02",
+            "region": "West Central",
+            "month": "2023-02",
+            "unaccountedOverExpectedPct": -1.469,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2023-03",
+            "region": "Iowa",
+            "month": "2023-03",
+            "unaccountedOverExpectedPct": -1.376,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-03",
+            "region": "West Central",
+            "month": "2023-03",
+            "unaccountedOverExpectedPct": -1.684,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-04",
+            "region": "Illinois",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.298,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2023-04",
+            "region": "Iowa",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.186,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-04",
+            "region": "South, West and Pacific",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.289,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-04",
+            "region": "West Central",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -2.052,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-05",
+            "region": "South, West and Pacific",
+            "month": "2023-05",
+            "unaccountedOverExpectedPct": -1.415,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-06",
+            "region": "Illinois",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.441,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-06",
+            "region": "North and East",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.493,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-06",
+            "region": "South, West and Pacific",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.786,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-06",
+            "region": "West Central",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.199,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2023-07",
+            "region": "North Central",
+            "month": "2023-07",
+            "unaccountedOverExpectedPct": -1.023,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-08",
+            "region": "Illinois",
+            "month": "2023-08",
+            "unaccountedOverExpectedPct": -1.717,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2023-08",
+            "region": "North Central",
+            "month": "2023-08",
+            "unaccountedOverExpectedPct": -1.638,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-08",
+            "region": "West Central",
+            "month": "2023-08",
+            "unaccountedOverExpectedPct": -1.845,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-09",
+            "region": "Illinois",
+            "month": "2023-09",
+            "unaccountedOverExpectedPct": -1.179,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-04",
+            "region": "Illinois",
+            "month": "2024-04",
+            "unaccountedOverExpectedPct": -1.821,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2024-04",
+            "region": "South, West and Pacific",
+            "month": "2024-04",
+            "unaccountedOverExpectedPct": -1.35,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2024-05",
+            "region": "North Central",
+            "month": "2024-05",
+            "unaccountedOverExpectedPct": -1.089,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-06",
+            "region": "Illinois",
+            "month": "2024-06",
+            "unaccountedOverExpectedPct": -1.201,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-07",
+            "region": "Illinois",
+            "month": "2024-07",
+            "unaccountedOverExpectedPct": -1.345,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-08",
+            "region": "Illinois",
+            "month": "2024-08",
+            "unaccountedOverExpectedPct": -1.342,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-08",
+            "region": "West Central",
+            "month": "2024-08",
+            "unaccountedOverExpectedPct": -1.997,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2024-09",
+            "region": "South, West and Pacific",
+            "month": "2024-09",
+            "unaccountedOverExpectedPct": -1.175,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-09",
+            "region": "West Central",
+            "month": "2024-09",
+            "unaccountedOverExpectedPct": -1.378,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-10",
+            "region": "Illinois",
+            "month": "2024-10",
+            "unaccountedOverExpectedPct": -1.012,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2024-10",
+            "region": "Iowa",
+            "month": "2024-10",
+            "unaccountedOverExpectedPct": -1.233,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-10",
+            "region": "West Central",
+            "month": "2024-10",
+            "unaccountedOverExpectedPct": -1.46,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-11",
+            "region": "Illinois",
+            "month": "2024-11",
+            "unaccountedOverExpectedPct": -1.396,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2024-11",
+            "region": "North Central",
+            "month": "2024-11",
+            "unaccountedOverExpectedPct": -1.786,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-11",
+            "region": "West Central",
+            "month": "2024-11",
+            "unaccountedOverExpectedPct": -1.494,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2024-12",
+            "region": "North Central",
+            "month": "2024-12",
+            "unaccountedOverExpectedPct": -1.454,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-12",
+            "region": "West Central",
+            "month": "2024-12",
+            "unaccountedOverExpectedPct": -1.727,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-01",
+            "region": "North Central",
+            "month": "2025-01",
+            "unaccountedOverExpectedPct": -1.602,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-01",
+            "region": "West Central",
+            "month": "2025-01",
+            "unaccountedOverExpectedPct": -1.348,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-02",
+            "region": "Iowa",
+            "month": "2025-02",
+            "unaccountedOverExpectedPct": -1.315,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-02",
+            "region": "North Central",
+            "month": "2025-02",
+            "unaccountedOverExpectedPct": -1.287,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-02",
+            "region": "West Central",
+            "month": "2025-02",
+            "unaccountedOverExpectedPct": -1.176,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2025-03",
+            "region": "Illinois",
+            "month": "2025-03",
+            "unaccountedOverExpectedPct": -1.252,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-03",
+            "region": "Iowa",
+            "month": "2025-03",
+            "unaccountedOverExpectedPct": -1.937,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-03",
+            "region": "North Central",
+            "month": "2025-03",
+            "unaccountedOverExpectedPct": -1.596,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-03",
+            "region": "West Central",
+            "month": "2025-03",
+            "unaccountedOverExpectedPct": -1.865,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-04",
+            "region": "Iowa",
+            "month": "2025-04",
+            "unaccountedOverExpectedPct": -1.845,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-04",
+            "region": "North Central",
+            "month": "2025-04",
+            "unaccountedOverExpectedPct": -1.187,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-05",
+            "region": "Iowa",
+            "month": "2025-05",
+            "unaccountedOverExpectedPct": -1.214,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-05",
+            "region": "North Central",
+            "month": "2025-05",
+            "unaccountedOverExpectedPct": -1.684,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-06",
+            "region": "Iowa",
+            "month": "2025-06",
+            "unaccountedOverExpectedPct": -1.092,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-06",
+            "region": "North Central",
+            "month": "2025-06",
+            "unaccountedOverExpectedPct": -1.466,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2025-06",
+            "region": "South, West and Pacific",
+            "month": "2025-06",
+            "unaccountedOverExpectedPct": -2.822,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-06",
+            "region": "West Central",
+            "month": "2025-06",
+            "unaccountedOverExpectedPct": -1.343,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-07",
+            "region": "Iowa",
+            "month": "2025-07",
+            "unaccountedOverExpectedPct": -1.252,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-07",
+            "region": "North Central",
+            "month": "2025-07",
+            "unaccountedOverExpectedPct": -1.398,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2025-08",
+            "region": "Illinois",
+            "month": "2025-08",
+            "unaccountedOverExpectedPct": -1.553,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-08",
+            "region": "Iowa",
+            "month": "2025-08",
+            "unaccountedOverExpectedPct": -1.009,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-08",
+            "region": "North Central",
+            "month": "2025-08",
+            "unaccountedOverExpectedPct": -1.505,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-08",
+            "region": "West Central",
+            "month": "2025-08",
+            "unaccountedOverExpectedPct": -1.368,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-11",
+            "region": "North Central",
+            "month": "2025-11",
+            "unaccountedOverExpectedPct": -1.242,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-11",
+            "region": "West Central",
+            "month": "2025-11",
+            "unaccountedOverExpectedPct": 0.646,
+            "z": 3.943,
+            "kinds": [
+              "spike"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-12",
+            "region": "West Central",
+            "month": "2025-12",
+            "unaccountedOverExpectedPct": 0.143,
+            "z": 2.424,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Illinois-2026-01",
+            "region": "Illinois",
+            "month": "2026-01",
+            "unaccountedOverExpectedPct": -1.184,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-01",
+            "region": "West Central",
+            "month": "2026-01",
+            "unaccountedOverExpectedPct": 0.41,
+            "z": 3.229,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-02",
+            "region": "West Central",
+            "month": "2026-02",
+            "unaccountedOverExpectedPct": 0.311,
+            "z": 2.931,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Iowa-2026-03",
+            "region": "Iowa",
+            "month": "2026-03",
+            "unaccountedOverExpectedPct": -1.218,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-03",
+            "region": "South, West and Pacific",
+            "month": "2026-03",
+            "unaccountedOverExpectedPct": -1.235,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-03",
+            "region": "West Central",
+            "month": "2026-03",
+            "unaccountedOverExpectedPct": -0.103,
+            "z": 1.678,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-04",
+            "region": "South, West and Pacific",
+            "month": "2026-04",
+            "unaccountedOverExpectedPct": -1.596,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-04",
+            "region": "West Central",
+            "month": "2026-04",
+            "unaccountedOverExpectedPct": -0.051,
+            "z": 1.837,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthCentr-2026-05",
+            "region": "North Central",
+            "month": "2026-05",
+            "unaccountedOverExpectedPct": -1.32,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-05",
+            "region": "South, West and Pacific",
+            "month": "2026-05",
+            "unaccountedOverExpectedPct": -1.239,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-05",
+            "region": "West Central",
+            "month": "2026-05",
+            "unaccountedOverExpectedPct": -0.027,
+            "z": 1.909,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Iowa-2026-06",
+            "region": "Iowa",
+            "month": "2026-06",
+            "unaccountedOverExpectedPct": -1.19,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-06",
+            "region": "South, West and Pacific",
+            "month": "2026-06",
+            "unaccountedOverExpectedPct": -1.75,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2026-07",
+            "region": "North Central",
+            "month": "2026-07",
+            "unaccountedOverExpectedPct": -1.321,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2026-08",
+            "region": "Iowa",
+            "month": "2026-08",
+            "unaccountedOverExpectedPct": -1.069,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2026-08",
+            "region": "North and East",
+            "month": "2026-08",
+            "unaccountedOverExpectedPct": -1.199,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-08",
+            "region": "South, West and Pacific",
+            "month": "2026-08",
+            "unaccountedOverExpectedPct": -1.736,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-09",
+            "region": "West Central",
+            "month": "2026-09",
+            "unaccountedOverExpectedPct": 0.692,
+            "z": 4.082,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Illinois-2026-10",
+            "region": "Illinois",
+            "month": "2026-10",
+            "unaccountedOverExpectedPct": 3.435,
+            "z": 2.972,
+            "kinds": [
+              "threshold"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-10",
+            "region": "West Central",
+            "month": "2026-10",
+            "unaccountedOverExpectedPct": 0.899,
+            "z": 4.709,
+            "kinds": [
+              "drift"
+            ]
+          }
+        ]
+      },
+      "injected": {
+        "seeds": 100,
+        "spikesPerRun": 6,
+        "drift": {
+          "months": 4,
+          "stepPct": 0.75
+        },
+        "sweep": [
+          {
+            "spikePct": 1,
+            "live": {
+              "f1": 0.049,
+              "precision": 0.027,
+              "recall": 0.242,
+              "fpPerRun": 85.5
+            },
+            "retrospective": {
+              "f1": 0.042,
+              "precision": 0.024,
+              "recall": 0.192,
+              "fpPerRun": 76.72
+            },
+            "toleranceOnly": {
+              "f1": 0.154,
+              "precision": 0.371,
+              "recall": 0.099,
+              "fpPerRun": 0.98
+            },
+            "liveSpikesCaughtPct": 13.167,
+            "liveDriftCaught": "85/100"
+          },
+          {
+            "spikePct": 2,
+            "live": {
+              "f1": 0.076,
+              "precision": 0.042,
+              "recall": 0.378,
+              "fpPerRun": 85.48
+            },
+            "retrospective": {
+              "f1": 0.056,
+              "precision": 0.031,
+              "recall": 0.256,
+              "fpPerRun": 76.83
+            },
+            "toleranceOnly": {
+              "f1": 0.252,
+              "precision": 0.529,
+              "recall": 0.17,
+              "fpPerRun": 0.98
+            },
+            "liveSpikesCaughtPct": 36,
+            "liveDriftCaught": "85/100"
+          },
+          {
+            "spikePct": 3,
+            "live": {
+              "f1": 0.126,
+              "precision": 0.07,
+              "recall": 0.646,
+              "fpPerRun": 85.6
+            },
+            "retrospective": {
+              "f1": 0.108,
+              "precision": 0.061,
+              "recall": 0.504,
+              "fpPerRun": 76.88
+            },
+            "toleranceOnly": {
+              "f1": 0.541,
+              "precision": 0.793,
+              "recall": 0.421,
+              "fpPerRun": 0.98
+            },
+            "liveSpikesCaughtPct": 80.333,
+            "liveDriftCaught": "85/100"
+          }
+        ]
+      }
+    },
+    {
+      "name": "shipped defaults, rolling expected loss",
+      "mode": "rolling",
+      "settings": {
+        "tolerancePct": 2.5,
+        "zThreshold": 3.5,
+        "cusumK": 0.5,
+        "cusumH": 5,
+        "reviewBelow": 0.6,
+        "window": 30,
+        "warmup": 8
+      },
+      "untouched": {
+        "evaluated": 348,
+        "liveAlarms": 59,
+        "liveAlarmRate": 0.17,
+        "retrospectiveFlagged": 49,
+        "kinds": {
+          "drift": 16,
+          "data_quality": 40,
+          "spike": 3
+        },
+        "alarms": [
+          {
+            "id": "Illinois-2022-01",
+            "region": "Illinois",
+            "month": "2022-01",
+            "unaccountedOverExpectedPct": 0.835,
+            "z": 1.351,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2022-01",
+            "region": "North and East",
+            "month": "2022-01",
+            "unaccountedOverExpectedPct": 1.896,
+            "z": 2.872,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-01",
+            "region": "South, West and Pacific",
+            "month": "2022-01",
+            "unaccountedOverExpectedPct": 1.366,
+            "z": 2.66,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Illinois-2022-02",
+            "region": "Illinois",
+            "month": "2022-02",
+            "unaccountedOverExpectedPct": 1.148,
+            "z": 1.879,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2022-02",
+            "region": "North and East",
+            "month": "2022-02",
+            "unaccountedOverExpectedPct": 1.74,
+            "z": 2.644,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-03",
+            "region": "South, West and Pacific",
+            "month": "2022-03",
+            "unaccountedOverExpectedPct": -1.03,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-05",
+            "region": "South, West and Pacific",
+            "month": "2022-05",
+            "unaccountedOverExpectedPct": -1.322,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2022-06",
+            "region": "Illinois",
+            "month": "2022-06",
+            "unaccountedOverExpectedPct": -3.24,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-06",
+            "region": "South, West and Pacific",
+            "month": "2022-06",
+            "unaccountedOverExpectedPct": -1.29,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2022-07",
+            "region": "North Central",
+            "month": "2022-07",
+            "unaccountedOverExpectedPct": -1.766,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2022-08",
+            "region": "Illinois",
+            "month": "2022-08",
+            "unaccountedOverExpectedPct": -2.536,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2022-08",
+            "region": "North Central",
+            "month": "2022-08",
+            "unaccountedOverExpectedPct": -1.19,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-09",
+            "region": "South, West and Pacific",
+            "month": "2022-09",
+            "unaccountedOverExpectedPct": 2.293,
+            "z": 5.279,
+            "kinds": [
+              "spike"
+            ]
+          },
+          {
+            "id": "Illinois-2023-01",
+            "region": "Illinois",
+            "month": "2023-01",
+            "unaccountedOverExpectedPct": -2.89,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-01",
+            "region": "North and East",
+            "month": "2023-01",
+            "unaccountedOverExpectedPct": -1.267,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2023-02",
+            "region": "Iowa",
+            "month": "2023-02",
+            "unaccountedOverExpectedPct": -1.11,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-02",
+            "region": "North and East",
+            "month": "2023-02",
+            "unaccountedOverExpectedPct": -1.136,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2023-03",
+            "region": "Iowa",
+            "month": "2023-03",
+            "unaccountedOverExpectedPct": -1.051,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-04",
+            "region": "Illinois",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.523,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-04",
+            "region": "South, West and Pacific",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.167,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2023-04",
+            "region": "West Central",
+            "month": "2023-04",
+            "unaccountedOverExpectedPct": -1.271,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-05",
+            "region": "South, West and Pacific",
+            "month": "2023-05",
+            "unaccountedOverExpectedPct": -1.18,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-06",
+            "region": "Illinois",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.74,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-06",
+            "region": "North and East",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.237,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2023-06",
+            "region": "South, West and Pacific",
+            "month": "2023-06",
+            "unaccountedOverExpectedPct": -1.551,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-08",
+            "region": "Illinois",
+            "month": "2023-08",
+            "unaccountedOverExpectedPct": -2.016,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2023-08",
+            "region": "North Central",
+            "month": "2023-08",
+            "unaccountedOverExpectedPct": -1.173,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2023-09",
+            "region": "Illinois",
+            "month": "2023-09",
+            "unaccountedOverExpectedPct": -1.478,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-09",
+            "region": "North and East",
+            "month": "2023-09",
+            "unaccountedOverExpectedPct": 1.403,
+            "z": 3.502,
+            "kinds": [
+              "spike"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-11",
+            "region": "North and East",
+            "month": "2023-11",
+            "unaccountedOverExpectedPct": 0.921,
+            "z": 2.437,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2023-12",
+            "region": "North and East",
+            "month": "2023-12",
+            "unaccountedOverExpectedPct": 0.742,
+            "z": 2.044,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2024-01",
+            "region": "North and East",
+            "month": "2024-01",
+            "unaccountedOverExpectedPct": 0.398,
+            "z": 1.283,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2024-02",
+            "region": "North and East",
+            "month": "2024-02",
+            "unaccountedOverExpectedPct": 0.628,
+            "z": 1.792,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "NorthandEa-2024-03",
+            "region": "North and East",
+            "month": "2024-03",
+            "unaccountedOverExpectedPct": 0.563,
+            "z": 1.647,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Illinois-2024-04",
+            "region": "Illinois",
+            "month": "2024-04",
+            "unaccountedOverExpectedPct": -2.396,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-06",
+            "region": "Illinois",
+            "month": "2024-06",
+            "unaccountedOverExpectedPct": -1.644,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-07",
+            "region": "Illinois",
+            "month": "2024-07",
+            "unaccountedOverExpectedPct": -1.788,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-08",
+            "region": "Illinois",
+            "month": "2024-08",
+            "unaccountedOverExpectedPct": -1.304,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-08",
+            "region": "West Central",
+            "month": "2024-08",
+            "unaccountedOverExpectedPct": -1.513,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-10",
+            "region": "Illinois",
+            "month": "2024-10",
+            "unaccountedOverExpectedPct": -1.028,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2024-10",
+            "region": "Iowa",
+            "month": "2024-10",
+            "unaccountedOverExpectedPct": -1.297,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Illinois-2024-11",
+            "region": "Illinois",
+            "month": "2024-11",
+            "unaccountedOverExpectedPct": -1.412,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2024-11",
+            "region": "North Central",
+            "month": "2024-11",
+            "unaccountedOverExpectedPct": -1.499,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "WestCentra-2024-12",
+            "region": "West Central",
+            "month": "2024-12",
+            "unaccountedOverExpectedPct": -1.001,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2025-01",
+            "region": "North Central",
+            "month": "2025-01",
+            "unaccountedOverExpectedPct": -1.029,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2025-01",
+            "region": "South, West and Pacific",
+            "month": "2025-01",
+            "unaccountedOverExpectedPct": 1.779,
+            "z": 3.545,
+            "kinds": [
+              "spike"
+            ]
+          },
+          {
+            "id": "Iowa-2025-03",
+            "region": "Iowa",
+            "month": "2025-03",
+            "unaccountedOverExpectedPct": -1.481,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "Iowa-2025-04",
+            "region": "Iowa",
+            "month": "2025-04",
+            "unaccountedOverExpectedPct": -1.358,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2025-06",
+            "region": "South, West and Pacific",
+            "month": "2025-06",
+            "unaccountedOverExpectedPct": -3.039,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2025-11",
+            "region": "North and East",
+            "month": "2025-11",
+            "unaccountedOverExpectedPct": 0.851,
+            "z": 2.147,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "Illinois-2025-12",
+            "region": "Illinois",
+            "month": "2025-12",
+            "unaccountedOverExpectedPct": 1.602,
+            "z": 1.326,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "WestCentra-2025-12",
+            "region": "West Central",
+            "month": "2025-12",
+            "unaccountedOverExpectedPct": 1.183,
+            "z": 1.513,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-01",
+            "region": "West Central",
+            "month": "2026-01",
+            "unaccountedOverExpectedPct": 1.299,
+            "z": 1.671,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "WestCentra-2026-02",
+            "region": "West Central",
+            "month": "2026-02",
+            "unaccountedOverExpectedPct": 1.123,
+            "z": 1.431,
+            "kinds": [
+              "drift"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-04",
+            "region": "South, West and Pacific",
+            "month": "2026-04",
+            "unaccountedOverExpectedPct": -1.226,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-06",
+            "region": "South, West and Pacific",
+            "month": "2026-06",
+            "unaccountedOverExpectedPct": -1.273,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthandEa-2026-08",
+            "region": "North and East",
+            "month": "2026-08",
+            "unaccountedOverExpectedPct": -1.488,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "SouthWesta-2026-08",
+            "region": "South, West and Pacific",
+            "month": "2026-08",
+            "unaccountedOverExpectedPct": -1.259,
+            "z": null,
+            "kinds": [
+              "data_quality"
+            ]
+          },
+          {
+            "id": "NorthCentr-2026-10",
+            "region": "North Central",
+            "month": "2026-10",
+            "unaccountedOverExpectedPct": 1.483,
+            "z": 2.119,
+            "kinds": [
+              "drift"
+            ]
+          }
+        ]
+      },
+      "injected": {
+        "seeds": 100,
+        "spikesPerRun": 6,
+        "drift": {
+          "months": 4,
+          "stepPct": 0.75
+        },
+        "sweep": [
+          {
+            "spikePct": 1,
+            "live": {
+              "f1": 0.095,
+              "precision": 0.055,
+              "recall": 0.347,
+              "fpPerRun": 58.19
+            },
+            "retrospective": {
+              "f1": 0.1,
+              "precision": 0.059,
+              "recall": 0.317,
+              "fpPerRun": 49.45
+            },
+            "toleranceOnly": {
+              "f1": 0.219,
+              "precision": 1,
+              "recall": 0.132,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 23.5,
+            "liveDriftCaught": "93/100"
+          },
+          {
+            "spikePct": 2,
+            "live": {
+              "f1": 0.144,
+              "precision": 0.083,
+              "recall": 0.539,
+              "fpPerRun": 58.71
+            },
+            "retrospective": {
+              "f1": 0.136,
+              "precision": 0.08,
+              "recall": 0.443,
+              "fpPerRun": 49.93
+            },
+            "toleranceOnly": {
+              "f1": 0.397,
+              "precision": 1,
+              "recall": 0.261,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 55.167,
+            "liveDriftCaught": "92/100"
+          },
+          {
+            "spikePct": 3,
+            "live": {
+              "f1": 0.196,
+              "precision": 0.113,
+              "recall": 0.758,
+              "fpPerRun": 59.41
+            },
+            "retrospective": {
+              "f1": 0.204,
+              "precision": 0.12,
+              "recall": 0.69,
+              "fpPerRun": 50.2
+            },
+            "toleranceOnly": {
+              "f1": 0.678,
+              "precision": 1,
+              "recall": 0.526,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 91.333,
+            "liveDriftCaught": "92/100"
+          }
+        ]
+      }
+    },
+    {
+      "name": "monthly-aggregate profile (chosen on 2018-21), rolling",
+      "mode": "rolling",
+      "settings": {
+        "tolerancePct": 2.5,
+        "zThreshold": 3.5,
+        "cusumK": 1,
+        "cusumH": 12,
+        "reviewBelow": 0.6,
+        "window": 30,
+        "warmup": 8,
+        "dataQualityPct": 4
+      },
+      "untouched": {
+        "evaluated": 348,
+        "liveAlarms": 2,
+        "liveAlarmRate": 0.006,
+        "retrospectiveFlagged": 0,
+        "kinds": {
+          "spike": 2
+        },
+        "alarms": [
+          {
+            "id": "NorthandEa-2022-01",
+            "region": "North and East",
+            "month": "2022-01",
+            "unaccountedOverExpectedPct": 1.896,
+            "z": 3.759,
+            "kinds": [
+              "spike"
+            ]
+          },
+          {
+            "id": "SouthWesta-2022-09",
+            "region": "South, West and Pacific",
+            "month": "2022-09",
+            "unaccountedOverExpectedPct": 2.293,
+            "z": 4.326,
+            "kinds": [
+              "spike"
+            ]
+          }
+        ]
+      },
+      "injected": {
+        "seeds": 100,
+        "spikesPerRun": 6,
+        "drift": {
+          "months": 4,
+          "stepPct": 0.75
+        },
+        "sweep": [
+          {
+            "spikePct": 1,
+            "live": {
+              "f1": 0.231,
+              "precision": 0.411,
+              "recall": 0.164,
+              "fpPerRun": 1.91
+            },
+            "retrospective": {
+              "f1": 0.226,
+              "precision": 1,
+              "recall": 0.137,
+              "fpPerRun": 0
+            },
+            "toleranceOnly": {
+              "f1": 0.219,
+              "precision": 1,
+              "recall": 0.132,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 7.333,
+            "liveDriftCaught": "74/100"
+          },
+          {
+            "spikePct": 2,
+            "live": {
+              "f1": 0.428,
+              "precision": 0.606,
+              "recall": 0.34,
+              "fpPerRun": 1.94
+            },
+            "retrospective": {
+              "f1": 0.42,
+              "precision": 1,
+              "recall": 0.28,
+              "fpPerRun": 0
+            },
+            "toleranceOnly": {
+              "f1": 0.397,
+              "precision": 1,
+              "recall": 0.261,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 36.667,
+            "liveDriftCaught": "74/100"
+          },
+          {
+            "spikePct": 3,
+            "live": {
+              "f1": 0.647,
+              "precision": 0.739,
+              "recall": 0.584,
+              "fpPerRun": 1.99
+            },
+            "retrospective": {
+              "f1": 0.69,
+              "precision": 1,
+              "recall": 0.54,
+              "fpPerRun": 0
+            },
+            "toleranceOnly": {
+              "f1": 0.678,
+              "precision": 1,
+              "recall": 0.526,
+              "fpPerRun": 0
+            },
+            "liveSpikesCaughtPct": 77.5,
+            "liveDriftCaught": "74/100"
+          }
+        ]
+      }
+    }
+  ]
+}

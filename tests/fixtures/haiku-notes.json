@@ -1,0 +1,975 @@
+{
+ "model": "claude-haiku-5-5",
+ "apiCalls": 13,
+ "log": [
+  {
+   "at": "2026-12-04T12:11:38.809Z",
+   "set": "dev",
+   "promptId": "804f38473db1",
+   "calls": 4,
+   "notes": 72
+  },
+  {
+   "at": "2026-12-04T12:11:59.416Z",
+   "set": "old",
+   "promptId": "804f38473db1",
+   "calls": 4,
+   "notes": 64
+  },
+  {
+   "at": "2026-12-04T12:12:13.061Z",
+   "set": "heldout",
+   "promptId": "804f38473db1",
+   "calls": 5,
+   "notes": 100
+  }
+ ],
+ "labels": {
+  "804f38473db1": {
+   "IBC valve not shut, lost approx 80 L": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "fish heads and frames from filleting": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "tray sealer temp low, tops peel straight off": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "melon rind from fruit salad line": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "event called off, canapes all made": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "tank still had foam in it when filled": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "koli ezilmis, urun saglam": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "new film size, test packs cut open": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "depositor dribbling between trays": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "sut tanki tasti": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "yoghurts made to stock, nobody ordered": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "filler bowl level sensor stuck, came over the top": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "depot didnt collect, 6 crates fresh milk": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "SKT gecmis maya paketleri": {
+    "category": "expired",
+    "hazard": false
+   },
+   "pallet of chicken stood on dock 3 hrs in sun": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "bolt gone from mixer arm after the run": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "mouse droppings by flour silo, bags binned": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "sesame buns ran before plain, belt not cleaned": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "pepper tops n seeds, 2 bins": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "nobody rotated the chiller, herbs wilted": {
+    "category": "expired",
+    "hazard": false
+   },
+   "planner doubled the qty by mistake": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "customer complaint lot pulled back from shops": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "choc bloom on surface, harmless": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "lab result came back positive, batch scrapped": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "no contamination, only box dented": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "simit rengi cok acik, musteri istemez": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "sandwich crusts removed for kids range": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "fazla uretim, market almadi": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "depoda unutulan krema, tarihi dolmus": {
+    "category": "expired",
+    "hazard": false
+   },
+   "soğan kabukları, hazırlık masası": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "line cleared for allergen-free run, remainder scrapped": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "pigeon got into hall above open trays": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "chicken backs + wing tips after portioning": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "light tube smashed over line 2": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "outer cases wet from rain, contents fine": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "butter 2 wks over, found on stock check": {
+    "category": "expired",
+    "hazard": false
+   },
+   "peynirde küf var": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "sauce all over floor, tote tap left open": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "juice a shade darker than the std": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "wrong language artwork on sleeve reel": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "urun degisimi, ilk 10 kg atildi": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "flour sack split on the lift, half on the deck": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "marul dis yapraklari ayiklandi": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "egg pulp tubs past their life": {
+    "category": "expired",
+    "hazard": false
+   },
+   "bank holiday demand lower than thought": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "oven coming up to temp, sacrificial trays": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "BBE printed as 2062 not 2026": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "croissants not layered properly, dense": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "old delivery hidden behind new one, flour": {
+    "category": "expired",
+    "hazard": false
+   },
+   "makine ayari icin deneme urunleri": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "getting the slicer thickness right, 2 logs used": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "vanilla to choc, pink-ish mix binned": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "spice tubs opened in march, lost aroma": {
+    "category": "expired",
+    "hazard": false
+   },
+   "pompa contasi kacirdi, sürekli damlıyor": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "potato eyes and green bits cut out": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "bottles scuffed on conveyor guide": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "cap torque low, caps spin": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "first 15 pots after wash had water in": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "gramaj dusuk cikti, urun saglam": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "bars 3mm short, cutter drifting": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "siparis iptal oldu 40 kasa ekmek kaldi": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "operator blue plaster not on finger at end of shift": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "QA ok, just underweight": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "milk smells funny": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "frozen berries from last season, freezer burn": {
+    "category": "expired",
+    "hazard": false
+   },
+   "pallet wrap came undone, top layer boxes fell": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "soguk oda kapisi acik kalmis sabaha kadar": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "urun yere dustu, atildi": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "baked 300 rolls, shop only wanted 220": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "cooler read 14 deg at 6am": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "syrup line blew at the clamp": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "MD kicked 4 pks": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "warm-up loaves until oven stable": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "cups cracked in the denester": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "ingredients not rotated, oldest bags unusable": {
+    "category": "expired",
+    "hazard": false
+   },
+   "gasket worn, steady drip all shift": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "cabbage hearts thrown out, usual amount": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "test run pieces after die swap": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "cream delivered monday never opened, gone off": {
+    "category": "expired",
+    "hazard": false
+   },
+   "weight below tolerance on scale 3": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "loaves came out too flat, taste fine": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "wet floor at filling station, maintenance called": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "best before passed on fruit prep drums": {
+    "category": "expired",
+    "hazard": false
+   },
+   "forklift hit a stack, outer boxes smashed": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "made 40 trays more than the order book": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "onion skins swept from prep area": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "foil lids not sticking on row 2": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "spare cups not needed by sales": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "yeast block older than date on label": {
+    "category": "expired",
+    "hazard": false
+   },
+   "forgotten pallet at back of warehouse, too old": {
+    "category": "expired",
+    "hazard": false
+   },
+   "bucket knocked over at mixing": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "too much baked for friday, nobody took it": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "pipe connection came loose, product everywhere": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "bread end pieces cut away before bagging": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "piece of blue plastic in the mix": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "pieces too small for retail spec": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "carrot tops + skins from peeler": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "pushed water through pipes, mixed phase to waste": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "culture sachets beyond their date": {
+    "category": "expired",
+    "hazard": false
+   },
+   "roots and damaged leaf taken off by hand": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "nut traces risk after wrong cleaning order": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "yogurt running out under the machine": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "print date missing on bags": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "label roll printed crooked": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "glass broke near line, everything around thrown away": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "vat overfilled and ran over the edge": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "offcuts from slicer, nothing unusual": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "emptying the pipes before next sku": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "forecast was high again, good bread left on racks": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "nozzle 4 squirting past the cups": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "cups filled 480g instead of 500g": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "ran the full mix although order was reduced": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "fell off conveyor onto ground": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "beginning of run rejects while settings tuned": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "bags ripped by the clipper, bread itself fine": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "new recipe start, first 20 units thrown": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "warehouse clear-out of dated raw goods": {
+    "category": "expired",
+    "hazard": false
+   },
+   "dough dropped out of the divider onto the frame": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "lettuce butts and wilted outer layers binned": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "shrink wrap open on one side": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "wrong barcode sticker roll loaded": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "adjusting machine after format swap": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "pale bake, quality said no for supermarket": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "finished goods with no destination, fresh today": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "customer cancelled late, pallets stayed in dispatch": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "yogurt texture a bit thin, still within safety limits": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "weekend promo did not happen, stock remains": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "green spots on crust, QA said bin it": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "lettuce crates sat 6 days in chiller, brown": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "punnets split at sealing, salad looks ok": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "oven too hot, black and smoking, not edible": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "fridge was off all night, product warm": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "peelings bin 2 emptied": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "uneven cut, looks bad but ok to eat": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "switching from strawberry to plain, first litres dumped": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "x-ray kicked out 12 packs, destroyed": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "store order dropped after we had already cooked the lasagne": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "filler calibration shots, 40 bottles emptied": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "planlama fazla verdi, 60 koli ayran elde kaldı": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "cam kirigi bulundu salata hattinda, tum parti imha": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "filler bowl foamd over, milk on the deck": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "homogeniser plunger packing gone, cream weeping out": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "interface between oat drink and dairy milk sent to waste": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "glass jar lids dented at capper, no breakage, jam fine": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "cream tank smells sour and fizzy when opened, dumped": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "BRINE RAN OUT OF CRACKED TROUGH OVERNITE": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "made to f/cast, sales came in 30% lower": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "surplus juice cartons after promo ended early": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "MD kicked 6 pks sliced ham, wire frm brush found": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "walk-in cooler read 14C at 6am, chicken inside all night": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "extruder startup, ropes not formed till temp up, 8kg": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "export load pulled by customer, choc bars finished and in date": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "best-before printed as 2062 on good yoghurts": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "sos kovasi devrildi, 20 kg gitti": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "pigeon got in hall, flew over open salad belt": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "croissants lopsided, eat fine": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "swapped vanilla to choc, first 30 pots mixed colour, binned": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "şurup tankı taştı, yaklaşık 50 lt kayıp": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "PORK LOIN FAT TRIM, STD AMOUNT": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "caps cross-threaded on capper, juice itself good": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "first-off sausages after casing size swap, 5kg": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "MADE 80 BAGUETTES TOO MANY, ALL GOOD": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "corn husks n silk, normal qty": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "renk acik cikti, kek satilmaz ama yenir": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "chicken backbones and skin after deboning shift": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "apple cores frm coring m/c, bin 4": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "sleeves glued off-centre, pkg only": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "soğuk oda arızası, tavuklar 12 derecede kalmış": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "OLD LOT OF COCOA POWDER, 3 MTHS OVER DATE": {
+    "category": "expired",
+    "hazard": false
+   },
+   "flowwrap fin seal opening up, bars fine, rewrap": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "min batch bigger than order, rest of yoghurts not ordered by anyone": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "potato skins from abrasive peeler, 3 crates": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "biscuits too dark on edges, not burnt, taste normal": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "leakin flange at pasteuriser outlet, approx 30L/hr": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "opened sesame paste kept too long beyond open-life": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "new delivery stacked in front, old eggs never used, date gone": {
+    "category": "expired",
+    "hazard": false
+   },
+   "carrot batons cut too thick for cust spec": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "soğan kabukları ve kökler, hazırlık masası": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "expired gelatine sacks in dry store": {
+    "category": "expired",
+    "hazard": false
+   },
+   "top film wrinkled and not welded on tray sealer 2, meals ok": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "bolt missing from mixer paddle after dough run": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "double batch of hummus run by mistake, only one needed": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "fish heads, frames and fins from filleting": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "bag-in-box outer split at glue line, bag intact": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "pallet wrap came off in transit, cases scuffed": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "depositor dribbling batter between moulds all run": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "cartons wet from roof drip, outer only, bottles fine": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "slicer blade reset for thick cut, first 10 loaves sacrificed": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "renk gecisi, pembe-beyaz karisik fondan ayrildi": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "chilled chicken thighs recieved fri, use-by was sunday, missed": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "no pest or damage, flour just 5 months beyond date in mezzanine": {
+    "category": "expired",
+    "hazard": false
+   },
+   "gramaj düşük, simitler 80g yerine 65g": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "wilted herbs from last weeks delivery, never issued to line": {
+    "category": "expired",
+    "hazard": false
+   },
+   "marul dis yapraklari ayiklandi normal fire": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "siparis iptal, 40 tepsi borek taze duruyor": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "custard kettle boiled over while unattended": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "sandwich loaf edges sliced off for crustless line": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "split in flexi pipe, choc mass sprayed over the wall": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "peanut batch run before plain choc, no clean between": {
+    "category": "changeover",
+    "hazard": true
+   },
+   "butter blocks in freezer dated last march": {
+    "category": "expired",
+    "hazard": false
+   },
+   "label reel ran out, 200 bottles went thru bare": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "IBC tap left open, 200L syrup gone down the gully": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "SKT geçmiş maya, soğuk odada bulundu": {
+    "category": "expired",
+    "hazard": false
+   },
+   "choc coating streaky and dull, eating qual ok": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "RECALL NOTICE FROM SUPPLIER, LISTERIA IN SMOKED SALMON LOT": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "WRONG SIZE TRAYS LOADED, PORTIONS OVERHANG, RETRAY": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "melon rind + seeds, metal det check ok, nothing found": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "chg from nut to nut-free line, purge dough dumped per allergen plan": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "QA passed all, just 25 cakes more than van could take": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "size change 400g to 1kg, setting-up packs scrapped": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "cheese slices uneven thicknss, rejected by retail": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "clamp truck squashed case corners, product checked no damage inside": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "spice mix BBE gone 2 wks ago, found at back of rack": {
+    "category": "expired",
+    "hazard": false
+   },
+   "köfte harcı yere düştü, atıldı": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "koli ezilmiş, içindeki ürün sağlam": {
+    "category": "packaging",
+    "hazard": false
+   },
+   "monday startup, depositor priming weights all over, 60 muffins out": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "tote of soup tipped off pallet truck, lost the lot": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "ürün değişimi, ilk 15 paket karışık çıktı atıldı": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "pineapple crowns + rind off the corer line": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "cip foam still in tank when milk was pumped in": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "stock count: 4 tubs fruit prep over life": {
+    "category": "expired",
+    "hazard": false
+   },
+   "CIP DONE, 1ST 50L JUICE AFTER RINSE WATERY, DUMPED": {
+    "category": "changeover",
+    "hazard": false
+   },
+   "meatballs not round, deformed frm former": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "burgers 95g should be 113g, QA ok just light": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "xtra 15 crates salad bowls, no order for them": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "operator blue plaster gone, was on hand at start of mince run": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "sausages too long for the tray": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "hydraulic oil dripped onto biscuit belt": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "baked 300 rolls, shop only took 220": {
+    "category": "overproduction",
+    "hazard": false
+   },
+   "tarihi gecmis sut tozu cuvallari, 6 adet": {
+    "category": "expired",
+    "hazard": false
+   },
+   "packer vomitting on shift, all handled sandwiches binned": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "pallets of ready meals left on dock in sun 4 hrs": {
+    "category": "unsafe",
+    "hazard": true
+   },
+   "broccoli stumps cut off, florets to line": {
+    "category": "trim_peel",
+    "hazard": false
+   },
+   "cola a bit flat, CO2 low vs target, micro fine": {
+    "category": "off_spec",
+    "hazard": false
+   },
+   "no foreign matter issue, just oil lost from fryer drain left open": {
+    "category": "spillage",
+    "hazard": false
+   },
+   "mouse droppings in opened sugar sack": {
+    "category": "unsafe",
+    "hazard": true
+   }
+  }
+ }
+}
